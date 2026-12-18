@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.claude/
+
+# Agent/tooling scratch space
+.project/temp/
+
+# Per-developer MCP client config; may contain provider keys.
+.mcp.json

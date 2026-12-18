@@ -1,0 +1,25 @@
+[project]
+name = "zombie-dice"
+version = "1.6.0"
+description = "Zombie Dice for Slack and Mattermost — press your luck, eat brains, don't get shotgunned"
+requires-python = ">=3.12"
+dependencies = [
+    "slack-bolt==1.28.0",
+    "flask==3.1.3",
+    "gunicorn==26.0.0",
+    "sqlalchemy==2.0.50",
+    "psycopg2-binary>=2.9",
+    "requests==2.34.2",
+]
+
+[dependency-groups]
+dev = ["pytest==9.0.3"]
+
+[tool.uv]
+package = false
+
+# Supply-chain cooldown window for dependency resolution.
+exclude-newer = "14 days"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
